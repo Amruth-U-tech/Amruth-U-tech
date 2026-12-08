@@ -117,7 +117,7 @@ Deep Learning based computer vision system for traditional Kolam pattern recogni
 - TensorFlow
 - Data Augmentation
 
-🔗 https://github.com/Amruth-U-tech/Kolam-Classification-Project
+🔗 https://github.com/Amruth-U-tech/AparnaBindu-v2
 
 ---
 
